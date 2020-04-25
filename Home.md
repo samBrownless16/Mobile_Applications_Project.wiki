@@ -4,7 +4,7 @@ On the home page the user will be able to select the news from a certain country
 ![Country Selection](https://github.com/samBrownless16/Mobile_Applications_Project/blob/master/src/assets/images/Instructions/Select_Country.JPG)
 
 
-The country selected will be saved to the local storage and when a news section page is selected the country will be pulled down from local storage and used to return news stories from that country.
+The country selected will be saved to local storage and when a news section page is selected the country will be pulled down from local storage and used to return news stories from that country.
 
 
 
