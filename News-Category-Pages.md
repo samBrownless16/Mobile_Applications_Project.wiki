@@ -1,2 +1,2 @@
-After selecting a category on the home page the relevant articles will display. The user can browse the articles returned and view them by clicking the 'View' button which launches the article in an ionic native browser which utilizes a plugin.
+After selecting a category on the home page the relevant articles will display with an article image, headline text and a 'View' button. The user can browse the articles returned and view them by clicking the 'View' button which launches the article in an ionic native browser which utilizes a plugin.
 ![Articles](https://github.com/samBrownless16/Mobile_Applications_Project/blob/master/src/assets/images/Instructions/News.JPG)
